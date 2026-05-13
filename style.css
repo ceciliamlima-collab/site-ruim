@@ -1,0 +1,107 @@
+/* style.css */
+
+body{
+  background-color: yellow;
+  font-family: Comic Sans MS;
+  margin: 0;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+marquee{
+  background: red;
+  color: lime;
+  font-size: 35px;
+  padding: 10px;
+}
+
+.topo{
+  background-color: blue;
+  color: white;
+  padding: 40px;
+  border: 10px dashed pink;
+}
+
+h1{
+  font-size: 60px;
+  transform: rotate(-3deg);
+}
+
+.menu{
+  background: black;
+  padding: 25px;
+}
+
+.menu a{
+  color: cyan;
+  text-decoration: none;
+  margin: 40px;
+  font-size: 30px;
+}
+
+.menu a:hover{
+  background: white;
+  color: red;
+}
+
+.conteudo{
+  display: flex;
+  justify-content: space-around;
+  margin-top: 50px;
+  flex-wrap: wrap;
+}
+
+.caixa{
+  background: orange;
+  width: 300px;
+  margin: 20px;
+  border: 8px dotted purple;
+  padding: 10px;
+  box-shadow: 10px 10px 0px green;
+}
+
+.caixa img{
+  width: 100%;
+  height: 200px;
+  border-radius: 0;
+  border: 5px solid red;
+}
+
+.caixa h2{
+  color: blue;
+  font-size: 40px;
+}
+
+.caixa p{
+  color: darkred;
+  font-size: 22px;
+}
+
+button{
+  background: lime;
+  color: red;
+  border: 5px groove blue;
+  padding: 15px;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+button:hover{
+  transform: scale(1.2) rotate(5deg);
+}
+
+.rodape{
+  margin-top: 80px;
+  background: purple;
+  color: yellow;
+  padding: 50px;
+}
+
+input{
+  padding: 20px;
+  font-size: 25px;
+  width: 300px;
+  background: black;
+  color: white;
+  border: 5px solid cyan;
+}
